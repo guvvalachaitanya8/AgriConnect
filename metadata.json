@@ -1,0 +1,6 @@
+{
+  "name": "AgriConnect",
+  "description": "Connecting Telangana farmers directly with agricultural distributors through live crop listings, reference mandi prices, and transparent price negotiation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
